@@ -4,10 +4,9 @@
 
 > **Result:** 250%+ growth in WooCommerce sessions. This measures visits, not revenue or orders.
 
-## Problem
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+## Objective
 
-The brand needed more people visiting its online store.
+Grow visits to the online store.
 
 ## My ownership
 | Workstream | My part |
@@ -30,15 +29,6 @@ flowchart LR
   S --> A[Analytics review] --> P[Next priorities]
 ```
 
-## Multi-channel trade-off
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
-
-Several channels reduce dependence on any one source. The cost is coordination, and it is harder to say which channel caused which share of growth.
-
 ## Not documented here
 Baseline, time period, channel split, alternatives weighed and approvers. No claim is made about them.
 
-## What I would do differently
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
-
-Set channel-level tracking and a dated baseline first, and report conversion and revenue next to sessions.

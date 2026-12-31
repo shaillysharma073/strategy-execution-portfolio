@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#14586b"/></linearGradient></defs>
-<rect width="1200" height="260" rx="18" fill="url(#g)"/>
-<g stroke="#5eead4" stroke-width="3" fill="none" opacity=".55"><path d="M860 200 L930 150 L1000 170 L1070 100 L1140 60"/></g>
-<g fill="#5eead4"><circle cx="860" cy="200" r="7"/><circle cx="930" cy="150" r="7"/><circle cx="1000" cy="170" r="7"/><circle cx="1070" cy="100" r="7"/><circle cx="1140" cy="60" r="7"/></g>
-<text x="60" y="120" font-family="Segoe UI, Arial" font-size="46" font-weight="700" fill="#ffffff">Strategy and Execution</text>
-<text x="60" y="170" font-family="Segoe UI, Arial" font-size="22" fill="#b6e3e9">Diagnose, compare, decide, deliver</text>
+<rect width="1200" height="260" rx="4" fill="#fbfaf7"/>
+<rect x="60" y="56" width="72" height="4" fill="#14586b"/>
+<text x="60" y="120" font-family="Georgia, serif" font-size="46" fill="#17202b">Strategy and Execution</text>
+<text x="60" y="170" font-family="Segoe UI, Arial" font-size="22" fill="#566272">Diagnose, compare, decide, deliver</text>
 </svg>

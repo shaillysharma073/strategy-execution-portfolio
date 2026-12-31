@@ -33,9 +33,6 @@ flowchart TD
 ## 6. Constraints and assumptions
 - **Constraint:** board members had different priorities and expectations.
 - **Constraint:** multiple requests arrived at once.
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
-
-- **Assumption:** a focused segment would respond better than broad marketing.
 
 ## 7. Proposed solution
 A direct, outreach-led approach to small businesses: define which businesses to approach, identify prospects, contact them and bring them into the pipeline.
@@ -61,29 +58,9 @@ These channels were discussed or explored. There was **no formal documented cost
 | Partnerships | Explored |
 | Marketplace and business listings | Considered for visibility |
 
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
-
-Qualitative view of the options (my retrospective judgement, not a scored analysis done at the time):
-
-```mermaid
-quadrantChart
-  title Options by speed and targeting
-  x-axis Slow to show results --> Fast to show results
-  y-axis Broad reach --> Precise targeting
-  Direct outreach: [0.75, 0.88]
-  Paid ads: [0.82, 0.45]
-  SEO: [0.2, 0.35]
-  Partnerships: [0.35, 0.68]
-  Listings: [0.55, 0.22]
-```
-
 ## 11. Trade-offs
-> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
 
-| Gained | Given up |
-|---|---|
-| Targeted conversations and early pipeline | Manual effort per prospect |
-| Clear segment focus | Possibly slower broad awareness than a paid push |
+Outreach gives targeted conversations but takes effort for each prospect. Paid ads and SEO remained options for wider reach.
 
 ## 12. Decision log
 | Decision | Decided by | Status |
