@@ -33,6 +33,8 @@ flowchart TD
 ## 6. Constraints and assumptions
 - **Constraint:** board members had different priorities and expectations.
 - **Constraint:** multiple requests arrived at once.
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 - **Assumption:** a focused segment would respond better than broad marketing.
 
 ## 7. Proposed solution
@@ -59,6 +61,8 @@ These channels were discussed or explored. There was **no formal documented cost
 | Partnerships | Explored |
 | Marketplace and business listings | Considered for visibility |
 
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Qualitative view of the options (my retrospective judgement, not a scored analysis done at the time):
 
 ```mermaid
@@ -74,6 +78,8 @@ quadrantChart
 ```
 
 ## 11. Trade-offs
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 | Gained | Given up |
 |---|---|
 | Targeted conversations and early pipeline | Manual effort per prospect |
