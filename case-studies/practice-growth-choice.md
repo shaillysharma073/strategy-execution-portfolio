@@ -22,6 +22,7 @@ flowchart TD
 | **Weighted score** | | **3.60** | **3.30** | **3.90** |
 
 ```mermaid
+%%{init: {'themeVariables': {'xyChart': {'plotColorPalette': '#14906f'}}}}%%
 xychart-beta
   title "Weighted score by option (invented)"
   x-axis ["Paid ads", "Wholesale", "Retention"]
